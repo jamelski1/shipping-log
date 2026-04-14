@@ -1,0 +1,21 @@
+## Core
+pydantic>=2.0,<3.0
+python-dateutil>=2.8
+
+## Data collection
+yfinance>=0.2.30
+requests>=2.31
+feedparser>=6.0
+
+## Data processing
+pandas>=2.0
+
+## CLI / Scheduling
+click>=8.1
+schedule>=1.2
+
+## Optional: EIA API, GDELT, NewsAPI
+# Set environment variables for API keys:
+#   EIA_API_KEY    — https://www.eia.gov/opendata/register.php
+#   NEWSAPI_KEY    — https://newsapi.org/register
+#   FRED_API_KEY   — https://fred.stlouisfed.org/docs/api/api_key.html
